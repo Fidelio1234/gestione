@@ -1,0 +1,147 @@
+.filter-section {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filter-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 8px;
+  border: 2px solid #e1e8ed;
+  border-radius: 12px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9em;
+}
+
+.filter-btn:hover {
+  transform: translateY(-2px);
+  border-color: #3498db;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  border-color: #3498db;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.3);
+}
+
+.filter-emoji {
+  font-size: 1.8em;
+  margin-bottom: 8px;
+}
+
+.filter-label {
+  font-weight: 700;
+  font-size: 0.95em;
+}
+
+/* Statistiche */
+.filter-stats {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.stat-label {
+  font-size: 0.8em;
+  color: #6c757d;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 1em;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.stat-item.entrate .stat-value {
+  color: #28a745;
+}
+
+.stat-item.spese .stat-value {
+  color: #dc3545;
+}
+
+/* Descrizione filtro */
+.filter-description {
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.9em;
+  font-weight: 500;
+  padding: 8px;
+  background: #e8f4f8;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-bar {
+    gap: 8px;
+  }
+  
+  .filter-btn {
+    padding: 12px 6px;
+  }
+  
+  .filter-emoji {
+    font-size: 1.5em;
+  }
+  
+  .filter-label {
+    font-size: 0.85em;
+  }
+  
+  .filter-stats {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .stat-item {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .filter-section {
+    padding: 15px;
+  }
+  
+  .filter-bar {
+    flex-wrap: wrap;
+  }
+  
+  .filter-btn {
+    flex: 1 1 calc(50% - 8px);
+    min-width: calc(50% - 8px);
+  }
+}

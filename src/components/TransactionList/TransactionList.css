@@ -1,0 +1,138 @@
+.transactions-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.transactions-card h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.no-transactions {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7f8c8d;
+}
+
+.no-transactions span {
+  font-size: 3em;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.no-transactions p {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transaction-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+  border-left: 4px solid #bdc3c7;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.transaction-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.transaction-item.entrata {
+  border-left-color: #28a745;
+  background: linear-gradient(135deg, #d4edda, #c8e6c9);
+}
+
+.transaction-item.spesa {
+  border-left-color: #dc3545;
+  background: linear-gradient(135deg, #f8d7da, #ffcdd2);
+}
+
+.transaction-icon {
+  font-size: 1.5em;
+  margin-right: 15px;
+}
+
+.transaction-info {
+  flex: 1;
+}
+
+.description {
+  display: block;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.time {
+  font-size: 0.85em;
+  color: #7f8c8d;
+}
+
+.transaction-amount {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.amount {
+  font-weight: bold;
+  font-size: 1.1em;
+  min-width: 100px;
+  text-align: right;
+}
+
+.amount.entrata {
+  color: #28a745;
+}
+
+.amount.spesa {
+  color: #dc3545;
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-delete:hover {
+  background: #c0392b;
+  transform: scale(1.1);
+}
+
+@media (max-width: 600px) {
+  .transaction-item {
+    padding: 12px 15px;
+  }
+  
+  .transaction-amount {
+    gap: 10px;
+  }
+  
+  .amount {
+    min-width: 80px;
+    font-size: 1em;
+  }
+}

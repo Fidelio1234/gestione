@@ -1,0 +1,196 @@
+.form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.form-card h2 {
+  color: #2c3e50;
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 1.5em;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #34495e;
+  font-size: 1em;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e1e8ed;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s;
+  background: #f8f9fa;
+}
+
+.form-group input:focus {
+  border-color: #3498db;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+  background: white;
+}
+
+.form-group input::placeholder {
+  color: #aab7c4;
+}
+
+/* Toggle Buttons Styling */
+.toggle-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.toggle-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 15px;
+  border: 3px solid #e1e8ed;
+  border-radius: 12px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1em;
+  font-weight: 600;
+}
+
+.toggle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-color: #bdc3c7;
+}
+
+.toggle-btn.active {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.toggle-btn.active.spesa {
+  border-color: #dc3545;
+  background: linear-gradient(135deg, #fff5f5, #fed7d7);
+  color: #dc3545;
+}
+
+.toggle-btn.active.entrata {
+  border-color: #28a745;
+  background: linear-gradient(135deg, #f0fff4, #c6f6d5);
+  color: #28a745;
+}
+
+.toggle-btn .icon {
+  font-size: 2em;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.toggle-btn .text {
+  font-size: 1.1em;
+  font-weight: 700;
+}
+
+/* Stato non attivo con colori tenui */
+.toggle-btn:not(.active).spesa {
+  color: #e74c3c;
+}
+
+.toggle-btn:not(.active).entrata {
+  color: #27ae60;
+}
+
+/* Primary Button */
+.btn-primary {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: 700;
+  width: 100%;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(52, 152, 219, 0.4);
+  background: linear-gradient(135deg, #2980b9, #1f618d);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-icon {
+  font-size: 1.2em;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .form-card {
+    padding: 20px 15px;
+    margin-bottom: 20px;
+  }
+  
+  .form-card h2 {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+  }
+  
+  .toggle-buttons {
+    gap: 10px;
+  }
+  
+  .toggle-btn {
+    padding: 15px 10px;
+  }
+  
+  .toggle-btn .icon {
+    font-size: 1.8em;
+  }
+  
+  .toggle-btn .text {
+    font-size: 1em;
+  }
+  
+  .btn-primary {
+    padding: 16px;
+    font-size: 1em;
+  }
+}
+
+@media (max-width: 400px) {
+  .toggle-buttons {
+    flex-direction: column;
+  }
+  
+  .toggle-btn {
+    flex-direction: row;
+    gap: 10px;
+    padding: 15px;
+  }
+  
+  .toggle-btn .icon {
+    margin-bottom: 0;
+    font-size: 1.5em;
+  }
+}

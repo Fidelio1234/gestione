@@ -1,0 +1,196 @@
+.history-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.history-card h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7f8c8d;
+}
+
+.no-data span {
+  font-size: 3em;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.day-group {
+  margin-bottom: 30px;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.day-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.date {
+  font-weight: 700;
+  color: #2c3e50;
+  font-size: 1.1em;
+}
+
+.day-total {
+  font-weight: 700;
+  font-size: 1.2em;
+}
+
+.day-total.positive {
+  color: #28a745;
+}
+
+.day-total.negative {
+  color: #dc3545;
+}
+
+.day-stats {
+  display: flex;
+  gap: 15px;
+  padding: 10px 20px;
+  background: #f1f3f4;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.stat {
+  font-size: 0.85em;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.stat.entrate {
+  background: #d4edda;
+  color: #155724;
+}
+
+.stat.spese {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.stat.count {
+  background: #e2e3e5;
+  color: #383d41;
+}
+
+.transactions-day {
+  padding: 15px 20px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.transaction-item:last-child {
+  border-bottom: none;
+}
+
+.transaction-info {
+  flex: 1;
+}
+
+.description {
+  display: block;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.time {
+  font-size: 0.8em;
+  color: #6c757d;
+}
+
+.transaction-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.amount {
+  font-weight: 700;
+  min-width: 80px;
+  text-align: right;
+}
+
+.amount.entrata {
+  color: #28a745;
+}
+
+.amount.spesa {
+  color: #dc3545;
+}
+
+.btn-delete {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.btn-delete:hover {
+  background: #c0392b;
+  transform: scale(1.1);
+}
+
+@media (max-width: 600px) {
+  .history-card {
+    padding: 15px;
+  }
+  
+  .day-header {
+    padding: 12px 15px;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+  
+  .day-stats {
+    padding: 8px 15px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  .transactions-day {
+    padding: 10px 15px;
+  }
+  
+  .transaction-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .transaction-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
